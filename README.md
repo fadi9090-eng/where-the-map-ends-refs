@@ -14,3 +14,12 @@ The six flat 2D references used for the Episode 1 test scene (18 Dec 2026), capt
 | lowell-sheet.jpg | Sergeant Lowell, with hand close-up. |
 | props-stone-and-pin.jpg | Boundary stone and brass pin. |
 | wend-market.jpg | Wend market square. The fountain's rose has eight points; to be redrawn with four. |
+
+## refs/ep1
+
+References for Episode 1, corrected against the continuity sheet (19 Dec 2026).
+
+| File | What it is |
+|---|---|
+| soren-sheet.jpg | Soren Valther, four views, nothing on his belt. Replaces the test-scene sheet. |
+| wend-market.jpg | Wend market square. The fountain's rose has four points and a notch. Replaces the test-scene plate. |
